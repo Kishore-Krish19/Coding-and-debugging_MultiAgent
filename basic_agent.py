@@ -127,13 +127,13 @@ if action == "write":
     # Step 1: Writer generates code
     writer_output = write_code(task)
 
-    print("\n=== ORIGINAL CODE ===")
+    print("\n########### ORIGINAL CODE ###########")
     print(writer_output)
 
     # Step 2: Debugger analyzes generated code
     debugger_output = debug_code(writer_output)
 
-    print("\n=== DEBUGGER REPORT ===")
+    print("\n########### DEBUGGER REPORT ###########")
     print(debugger_output)
 
     # Step 3: Check whether correction is needed
@@ -160,13 +160,13 @@ if action == "write":
         # Step 5: Writer attempts to correct the code
         corrected_code = write_code(correction_task)
 
-        print("\n=== CORRECTED CODE ===")
+        print("\n########### CORRECTED CODE ###########")
         print(corrected_code)
 
         # Step 6: Debugger checks the corrected code
         final_debug_output = debug_code(corrected_code)
 
-        print("\n=== FINAL DEBUGGER REPORT ===")
+        print("\n########### FINAL DEBUGGER REPORT ###########")
         print(final_debug_output)
 
         if needs_correction(final_debug_output):
@@ -181,7 +181,7 @@ elif action == "debug":
 
     debugger_output = debug_code(task)
 
-    print("\n=== DEBUGGER REPORT ===")
+    print("\n########### DEBUGGER REPORT ###########")
     print(debugger_output)
 
     if needs_correction(debugger_output):
@@ -198,7 +198,7 @@ elif action == "debug":
 
         corrected_code = write_code(correction_task)
 
-        print("\n=== CORRECTED CODE ===")
+        print("\n########### CORRECTED CODE ###########")
         print(corrected_code)
 
     else:
